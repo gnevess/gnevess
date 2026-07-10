@@ -49,7 +49,7 @@ const stack = {
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=gnevess&background=050807&ring=2fd9c0&fire=ff8a2a&currStreakLabel=2fd9c0&sideLabels=e9f2ef&currStreakNum=e9f2ef&sideNums=e9f2ef&dates=8fa39d&hide_border=true" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=gnevess&background=050807&ring=2fd9c0&fire=ff8a2a&currStreakLabel=2fd9c0&sideLabels=e9f2ef&currStreakNum=e9f2ef&sideNums=e9f2ef&dates=8fa39d&hide_border=true&mode=weekly" alt="Contribution streak" />
 
 </div>
 
@@ -57,7 +57,7 @@ const stack = {
 
 <div align="center">
 
-<sub>Have a role to fill or a problem worth solving? <a href="mailto:contact@gneves.dev">My inbox is always open</a>. &nbsp;·&nbsp; Também em português: <a href="https://gneves.dev/pt">gneves.dev/pt</a></sub>
+<sub>Have a role to fill or a problem worth solving? <a href="https://gneves.dev/#contact">My inbox is always open</a>. &nbsp;·&nbsp; Também em português: <a href="https://gneves.dev/pt">gneves.dev/pt</a></sub>
 
 <samp>— shipped from Rio de Janeiro</samp>
 
