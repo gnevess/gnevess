@@ -49,9 +49,6 @@ const stack = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=gnevess&show_icons=true&hide_border=true&bg_color=050807&title_color=2fd9c0&text_color=e9f2ef&icon_color=ff8a2a&count_private=true" alt="Gabriel Neves — GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gnevess&layout=compact&hide_border=true&bg_color=050807&title_color=2fd9c0&text_color=e9f2ef" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=gnevess&background=050807&ring=2fd9c0&fire=ff8a2a&currStreakLabel=2fd9c0&sideLabels=e9f2ef&currStreakNum=e9f2ef&sideNums=e9f2ef&dates=8fa39d&hide_border=true" alt="Contribution streak" />
 
 </div>
